@@ -2,3 +2,11 @@
 * [Bruce Schneier bestätigt, dass eure Prompts nicht geheim gehalten werden](https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html)
 * [>>[...] Sexualisierte Gewalt, ob sie von einem Mann, einer Frau oder einem anderen Geschlecht ausgeht, ist immer schlimm – denn sie findet in einem Machtverhältnis statt.<<](https://netzpolitik.org/2026/digitale-gewalt-frauen-sind-auch-taeterinnen/)
 * [>>CCC nimmt Stellung zu geplantem Überwachungsbündel für die Polizei Schleswig-Holsteins<<](https://www.ccc.de/updates/2026/ccc-veroeffentlicht-stellungnahme-landtag-schleswig-holstein)
+* [treestyletab wurde in der Version 4.5.0 veröffentlicht.](https://github.com/piroor/treestyletab/releases/tag/4.5.0)
+* [Magdeburg entscheidet, ob das erste mal seit 1945 ein rechtsetremer und neoliberaler Ministerpräsident in einem deutschen Land gewählt wird, oder nicht.](https://netzpolitik.org/2026/live-blog-aus-magdeburg-der-erste-wahlgang-wird-ausgezaehlt/)
+* Hackfressenbuch drueckt sein LLM-Agenten Muse in all seine Produkte: [>>Wer A sagt, muss auch B sagen. Muse kommt mit Risiken und Nebenwirkungen, denn das Ziel von Meta ist Profiling. Der Meta Agent baut tiefgehende Profile über Gewohnheiten,  Finanzen oder Gesundheitsdaten auf. [...]<<](https://borncity.com/blog/2026/12/08/meta-laesst-ki-assistent-muse-auf-europaeer-los-ich-wuerde-die-finger-von-lassen/)
+* Pete Reynolds stellt die richtige Frage zum Thema LLM's: [>>We Must Create
+the Shit Machine<<](https://www.mcsweeneys.net/articles/we-must-create-the-shit-machine)
+* [>>LobbyControl zeichnet heute den Verband der Automobilindustrie (VDA) mit dem zweiten „brennenden Öltropfen“ auf dem Klima-Walk-of-Shame aus<<](https://www.lobbycontrol.de/pressemitteilung/karoline-herfurth-und-lobbycontrol-vergeben-negativpreis-brennender-oeltropfen-an-den-verband-der-automobilindustrie-127781/)
+* [DMARC ist jetzt DMARCbis](https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/)
+* [ERGO und DKV sind seit Tagen kaputt.](https://borncity.com/blog/2026/12/07/weiss-jemand-was-bei-der-ergo-versicherung-los-ist-7-12-2026/) - Das ist in der selbst gewählten "digital only"-Welt schlecht, da so keine Auszahlungen beantragt werden können. Es trifft also nur den Kunden, der dann halt die 30 K für seine OP nicht bezahlt bekommt.
