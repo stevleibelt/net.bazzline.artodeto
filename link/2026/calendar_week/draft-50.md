@@ -23,3 +23,8 @@ the Shit Machine<<](https://www.mcsweeneys.net/articles/we-must-create-the-shit-
 * [Microsoft Defender ist kaputt.](https://borncity.com/blog/2026/12/10/microsoft-defender-merkwuerdigkeiten-und-bugs-dez-2026/)
 * [Das BKA nutzt jetzt ein Werkzeug um die Strafverfolgung gegen EU-Bürger auf Grund von Aktendaten zu automatisieren.](https://netzpolitik.org/2026/polizeiregister-indexsystem-epris-eu-strafverfolger-vernetzen-jetzt-auch-akten-zu-verdaechtigen/)
 * [Der Ex-Mediamarkt und jetzt CDU Digitalminister Karsten Wildberger tut CDU-Dinge.](https://netzpolitik.org/2026/netzneutralitaet-wem-es-digitalminister-wildberger-recht-machen-moechte/) - Die Netzneutralität als Schutzschild des Volkes gegen den totalen Ausverkauf wird für Lobbygelder verbrannt.
+* [documenso wurde in der Version 2.23.0 veröffentlicht.](https://github.com/documenso/documenso/releases/tag/v2.23.0)
+* [python reflex wurde in der Version 0.12.0 veröffentlicht.](https://github.com/reflex-dev/reflex/releases/tag/v0.12.0)
+* Es könnte lustig sein, da schreibt man der AOK-Plus, dass [man sich im Portal >>Mein AOK<< wegen der Zwangs-App nicht mehr anmelden kann](https://artodeto.bazzline.net/archives/24505-Die-KW-492026-im-Link-Rueckblick.html). Was macht die AOK? Schickt einem eine E-Mail mit dem Betreff >>Erinnerung: Ungelesene Nachricht im „Meine AOK“-Postfach<<
+* [>>[...] Pendel-App „Sachsen Fährt Mit” ist jetzt kostenlos nutzbar<<](https://www.tu-chemnitz.de/tu/pressestelle/aktuell/13834) - Danke TU Chemnitz!
+* [Character.ai verkauft jetzt persönliche Daten](https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html) - Das ist halt alles Konkursmasse und so billig kommt keiner mehr dran!
