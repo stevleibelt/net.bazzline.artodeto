@@ -42,3 +42,7 @@ the Shit Machine<<](https://www.mcsweeneys.net/articles/we-must-create-the-shit-
 * [Element Classic wird jetzt Element X](https://blog.hrz.tu-chemnitz.de/urzcommunity/2026/12/11/15-12-2026-umstellung-matrix-und-element-x/)
 * [>>One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. [...]<<](https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html)
 * [Dank der Big-Tech-Lobby wird der Digital Fairness Act zur Bürgerverarsche](https://www.lobbycontrol.de/macht-der-digitalkonzerne/so-schwaecht-die-big-tech-lobby-den-verbraucherinnen-schutz-127848/) - Damit treiben die bestehenden Parteien die Menschen weiter in die Arme der neoliberalen Rattenfänger
+* [redis_exporter wurde in der Version 1.100.0 veröffentlicht.](https://github.com/oliver006/redis_exporter/releases/tag/v1.100.0)
+* [EOS wurde in der Version 0.4.0 veröffentlicht.](https://github.com/Akkudoktor-EOS/EOS/releases/tag/v0.4.0)
+* [Eine Sicherheitsübung der DARPA aus dem Jahr 1996 wurde von den Big-Tech-Konzernen wieder als Vorlage zur Realitätsschaffung genutzt.](https://netzpolitik.org/2026/degitalisierung-the-day-after/) - Man sollte den Marktfreien einfach keine Geschichten erzählen, die nehmen das als bare Münze und versuchen daraus die Realität zu machen.
+* [Ihr wollt in den Urlaub fahren? Nutzt einfach kein WhatsApp](https://borncity.com/blog/2026/12/13/sicherheitsvorfaelle-reisebuchungen-jugendherbergen-fewo-premier-inn/)
