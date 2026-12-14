@@ -1,0 +1,5 @@
+* [pypdf wurde in der Version 7.4.0 veröffentlicht.](https://github.com/py-pdf/pypdf/releases/tag/7.4.0)
+* [librenms wurde in der Version 26.12.0 veröffentlicht.](https://github.com/librenms/librenms/releases/tag/26.12.0)
+* [Lobbykontrol zeigt auf, wie sehr der amazon-Konzern breits Einfluss auf EU-Digitalregeln nimmt.](https://www.lobbycontrol.de/macht-der-digitalkonzerne/wie-amazon-mit-lobbymacht-einfluss-nimmt-127997/)
+* [>>Die Sorge, bei einer Demonstration fotografiert und möglicherweise in polizeilichen Datenbanken gespeichert zu werden, kann Menschen davon abhalten, ihre Meinung öffentlich zu zeigen oder überhaupt an Protesten teilzunehmen. [...]<<](https://netzpolitik.org/2026/verwaltungsgericht-berlin-polizei-gesteht-dass-abfotografieren-aller-demo-plakate-rechtswidrig-war/)
+* [>>[...] Or maybe programming languages and their respective communities will have a longer shelf life than I’m currently assuming.<<](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/)
