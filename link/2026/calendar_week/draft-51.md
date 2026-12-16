@@ -7,3 +7,8 @@
 * [Dank LLM's kann nun jeder das Getippte wiederherstellen, wenn nur der Klang aufgenommen wurde.](https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html)
 * [Die CDU fördert weiter die soziale Kälte.](https://netzpolitik.org/2026/archiv-der-jugendkulturen-vor-dem-aus-uns-brechen-hier-die-wichtigsten-saeulen-weg/) - Wenn Leck-Eier wieder erzählt, wie viele Milliarden Euro "für Soziales" ausgegeben werden, erinnert euch, dass dort auch jegliche Rentenzahlungen enthalten sind. Auch jene Rentenzahlungen für Ex-CDU-ler und Politikern, die gerne mal mit 10K Rente pro Monat nach Hause gehen - zuzüglich ihren mehreren tausend Euro von Zinsen.
 * [Libinput wurde in der Version 1.33.0 veröffentlicht.](https://www.phoronix.com/news/libinput-1.33)
+* [chipStar wurde in der Version 1.4.0 veröffentlicht.](https://github.com/CHIP-SPV/chipStar/releases/tag/v1.4.0)
+* [>>[...] AI tools have made it much easier to create scam campaigns that are both more sophisticated and have greater reach [...]<<](https://martinfowler.com/fragments/2026-12-15.html)
+* [GOverlay wurde in der Version 2.1.0 veröffentlicht.](https://github.com/benjamimgois/goverlay/releases/tag/2.1)
+* [sshuttle wurde in der Version 2.1.0 veröffentlicht.](https://github.com/sshuttle/sshuttle/releases/tag/v2.1.0)
+* [In YAML packt man mit `<bahse64 data>` also auch binäre Daten rein.](https://utcc.utoronto.ca/~cks/space/blog/tech/YamlBinaryDataQuestion)
