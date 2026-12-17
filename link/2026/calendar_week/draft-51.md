@@ -12,3 +12,9 @@
 * [GOverlay wurde in der Version 2.1.0 veröffentlicht.](https://github.com/benjamimgois/goverlay/releases/tag/2.1)
 * [sshuttle wurde in der Version 2.1.0 veröffentlicht.](https://github.com/sshuttle/sshuttle/releases/tag/v2.1.0)
 * [In YAML packt man mit `<bahse64 data>` also auch binäre Daten rein.](https://utcc.utoronto.ca/~cks/space/blog/tech/YamlBinaryDataQuestion)
+* [fog wurde in der Version 1.8.0 veröffentlicht.](https://github.com/FOGProject/fogproject/releases/tag/1.8.0)
+* [ty wurde in der Version 1.5.0 veröffentlicht.](https://github.com/astral-sh/ty/releases/tag/1.5.0)
+* [RapidFuzz wurde in der Version 4.0.0 veröffentlicht.](https://github.com/rapidfuzz/RapidFuzz/releases/tag/v4.0.0)
+* [Google begründet das Zwangskonto bei der Suche damit, dass (deren eigene) LLM-Crawler deren Infrastruktur zu sehr belasten](https://borncity.com/blog/2026/12/16/google-suche-verlangt-nach-ergebnisseite-3-eine-anmeldung/) - Wohlgemerkt, bei google ist es wie bei amazon, die ersten zehn Seiten beinhalten nur "Sponsored Links", sprich Werbung
+* Nein? Doch! Oh? [>>Irlands Datenschutzbehörde ist womöglich nicht so unabhängig, wie es notwendig und gesetzlich vorgeschrieben wäre. [...]<<](https://netzpolitik.org/2026/un-sonderberichterstatterinnen-zweifel-an-der-irischen-datenschutzbehoerde/)
+* Vorerst abgewendet: [>>Ein Versuch des Bundesinnenministeriums, das Informationsfreiheitsgesetz zu schwächen, ist gescheitert. Dobrindts Ministerium hat im „Transparenz-Anpassungsgesetz“ eine im Referentenentwurf noch vorgesehene Änderung des Informationsfreiheitsgesetzes gestrichen [...]<<](https://netzpolitik.org/2026/staatliche-transparenz-dobrindt-scheitert-mit-angriff-auf-informationsfreiheit/) - Erwartet weitere Angriffe Brüder und Schwestern, wir müssen standhaft bleiben!
