@@ -11,3 +11,4 @@
 * Das BKA bekommt eine [>>[...] Gesichtersuche im Internet und automatisierte Datenanalyse [...]<<](https://netzpolitik.org/2026/zweckentfremdet-digitale-ermittlungen-ohne-grenzen/) - Und mehr, das Wahrheitsministerium wird aufgebaut
 * [Darktable wurde in der Version 5.8.0 veröffentlicht.](https://lwn.net/Articles/1115620/)
 * [Hier gibt es einen schönen Vergleich wie teuer eine Interaktion in SQL in einer Programmiersprache ist.](https://www.percona.com/blog/popular-programming-languages-with-mysql-cpu-cost-and-shifting-rankings/) - PHP ist besser als GO, python hat noch deutlich "Luft nach oben"
+* [nextcloud news wurde in der Version 30.0.0 veröffentlicht.](https://github.com/nextcloud/news/releases/tag/30.0.0)
