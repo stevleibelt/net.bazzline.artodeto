@@ -22,3 +22,7 @@
 * [Distrobox wurde in der Version 2.0.0 veröffentlicht.](https://github.com/89luca89/distrobox/releases/tag/2.0.0)
 * [rqlite wurde in der Version 10.11.0 veröffentlicht.](https://github.com/rqlite/rqlite/releases/tag/v10.11.0)
 * [Das Neusprech hinter Bürokratieabbau ist Entpolitisierung und Technokratisierung](https://netzpolitik.org/2026/interview-hinter-der-forderung-nach-buerokratieabbau-stehen-verteilungskonflikte/)
+* [Anacron ist kaputt.](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
+* [GNU coreutils wurde in der Version 9.13.0 veröffentlicht.](https://lwn.net/Articles/1116407/)
+* [webmin wurde in der Version 2.690.0 veröffentlicht.](https://github.com/webmin/webmin/releases/tag/2.690)
+* [sqlmodel wurde in der Version 0.0.52 veröffentlicht.](https://github.com/fastapi/sqlmodel/releases/tag/0.0.52)
