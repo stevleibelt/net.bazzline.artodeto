@@ -1,5 +1,5 @@
-* [SkySend wurde in der Version 3.5.0 veröffentlicht.](https://github.com/Skyfay/SkySend/releases/tag/v3.5.0)
-* [simdjson wurde in der Version 5.5.0 veröffentlicht.](https://github.com/simdjson/simdjson/releases/tag/v5.5.0)
+* [SkySend wurde in der Version 3.6.0 veröffentlicht.](https://github.com/Skyfay/SkySend/releases/tag/v3.6.0)
+* [simdjson wurde in der Version 5.6.0 veröffentlicht.](https://github.com/simdjson/simdjson/releases/tag/v5.6.0)
 * [Kuketz führt euch in die weiteren Details von RethinkDNS](https://www.kuketz-blog.de/rethinkdns-apps-gezielt-mit-firewall-regeln-kontrollieren-teil-2/)
 * [>>We're probably looking at the end of running "stable versions"<<](https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore) - Das fast das Jahr 2026 sehr gut zusammen.
 * [Los jetzt, netzpolitik.org fehlen noch 192k Euro für das Jahr 2027](https://netzpolitik.org/2026/alarm-uns-fehlen-noch-205-000-euro-jetzt-wird-es-ernst/)
@@ -25,4 +25,7 @@
 * [Anacron ist kaputt.](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
 * [GNU coreutils wurde in der Version 9.13.0 veröffentlicht.](https://lwn.net/Articles/1116407/)
 * [webmin wurde in der Version 2.690.0 veröffentlicht.](https://github.com/webmin/webmin/releases/tag/2.690)
-* [sqlmodel wurde in der Version 0.0.52 veröffentlicht.](https://github.com/fastapi/sqlmodel/releases/tag/0.0.52)
+* [sqlmodel wurde in der Version 0.0.53 veröffentlicht.](https://github.com/fastapi/sqlmodel/releases/tag/0.0.53)
+* [>>Gott sitzt nicht im Silicon Valley<<](https://netzpolitik.org/2026/breakpoint-zukunft-ist-ein-verb/)
+* [>>[...] Und dann kamen in den 2000ern soziale Medien und die großen Datensammelkonzerne dazu. Wenn wir kommerziellen Anbietern wie Facebook und Google sowieso unser ganzes Leben offenbaren, warum dann noch darüber aufregen, was der Staat über uns wissen will?<<](https://netzpolitik.org/2026/widerstand-gegen-ueberwachung-zwei-leben-fuer-grundrechte/) - "Social Media" ist ein Konzept um die Menschen mit unwichtigem Kram beschäftigt zu halten, während man sie zu Sklaven degeneriert
+* [Kuketz zeigt euch auf, wie Ihr mit OpenWRT zentral VPN für eurer Internet einstellt.](https://www.kuketz-blog.de/was-tun-wenn-die-vorratsdatenspeicherung-wirklich-kommt/)
