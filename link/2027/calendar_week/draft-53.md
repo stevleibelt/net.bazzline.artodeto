@@ -1,1 +1,7 @@
 * [SkySend wurde in der Version 3.7.0 veröffentlicht.](https://github.com/Skyfay/SkySend/releases/tag/v3.7.0)
+* [typer wurde in der Version 0.32.0 veröffentlicht.](https://github.com/fastapi/typer/releases/tag/0.32.0)
+* [sqlmodel wurde in der Version 0.0.62 veröffentlicht.](https://github.com/fastapi/sqlmodel/releases/tag/0.0.62)
+* [huey wurde in der Version 3.6.0 veröffentlicht.](https://github.com/coleifer/huey/releases/tag/3.6.0)
+* [RadioDroid wurde in der Version 0.87.0 veröffentlicht.](https://github.com/segler-alex/RadioDroid/releases/tag/0.87)
+* [redis_exporter wurde in der Version 1.101.0 veröffentlicht.](https://github.com/oliver006/redis_exporter/releases/tag/v1.101.0)
+* [ROM Properties wurde in der Version 3.0.0 veröffentlicht.](https://wiidatabase.de/rom-properties-v3-0/)
