@@ -1,7 +1,16 @@
 * [SkySend wurde in der Version 3.8.0 veröffentlicht.](https://github.com/Skyfay/SkySend/releases/tag/v3.8.0)
 * [typer wurde in der Version 0.35.0 veröffentlicht.](https://github.com/fastapi/typer/releases/tag/0.35.0)
-* [sqlmodel wurde in der Version 0.0.68 veröffentlicht.](https://github.com/fastapi/sqlmodel/releases/tag/0.0.68)
+* [sqlmodel wurde in der Version 0.0.69 veröffentlicht.](https://github.com/fastapi/sqlmodel/releases/tag/0.0.69)
 * [huey wurde in der Version 3.6.0 veröffentlicht.](https://github.com/coleifer/huey/releases/tag/3.6.0)
-* [RadioDroid wurde in der Version 0.87.0 veröffentlicht.](https://github.com/segler-alex/RadioDroid/releases/tag/0.87)
+* [RadioDroid wurde in der Version 0.88.0 veröffentlicht.](https://github.com/segler-alex/RadioDroid/releases/tag/0.88)
 * [redis_exporter wurde in der Version 1.101.0 veröffentlicht.](https://github.com/oliver006/redis_exporter/releases/tag/v1.101.0)
 * [ROM Properties wurde in der Version 3.0.0 veröffentlicht.](https://wiidatabase.de/rom-properties-v3-0/)
+* [RapidFuzz wurde in der Version 4.1.0 veröffentlicht.](https://github.com/rapidfuzz/RapidFuzz/releases/tag/v4.1.0)
+* [OpenEverest wurde in der Version 2.0.0 veröffentlicht.](https://github.com/openeverest/openeverest/releases/tag/v2.0.0)
+* [>>"Unsere Antwort sollte sein, den Menschen mehr Mitbestimmung über ihre Zukunft zu geben", ist das Credo des Excerpts von Nadella. [...]<<](https://borncity.com/blog/2026/12/29/microsofts-chef-satya-nadella-zweifelt-wird-ki-die-menschen-wirklich-besser-stellen/) - Ein Marktfreier/Überreicher möchte den Pöbel auf einmal Macht geben, rüstet euch, dies ist Neusprech für libertäre Entmachtung der nicht Marktfreien
+* [>>In fünf Tagen geht die digitale Brieftasche „d‑you“ an den Start. Wie einfach sich die Wallet übernehmen lässt, demonstrierte der Sicherheitsforscher Martin Tschirsich auf dem Chaos Communication Congress. Kriminelle könnten so digitale Identitäten missbrauchen.<<](https://netzpolitik.org/2026/sicherheitsforscher-warnt-kriminelle-koennen-digitale-brieftasche-d-you-kapern/) - In Deutschland ist das herausfinden und demonstrieren von Sicherheitslücken weiterhin potentiell strafbar.
+* [Coinbase ist kaputt.](https://borncity.com/blog/2026/12/27/kryptoboerse-coinbase-gehackt-millionen-euro-schaden/)
+* [Wer >>Mein Vonovia<< nutzt, erlaubt dem Konzern die vollständige Erfassung eures Lebens über die >>smarten Rauchmelder<<](https://www.kuketz-blog.de/smarte-rauchmelder-was-temperatur-und-luftfeuchtigkeit-ueber-euren-alltag-verraten/)
+* [>>[...] Flask is a mature project, so it's getting harder to find bugs or areas that need to change or grow, and this is actually good in my opinion [...]<<](https://blog.miguelgrinberg.com/post/flask-in-2026)
+* [>>Bertolt Brecht, Robert Walser, Emil Nolde: Die Werke einiger künstlerischer Schwergewichte des zwanzigsten Jahrhunderts werden im Jahr 2027 gemeinfrei. [...]<<](https://netzpolitik.org/2027/public-domain-day-eine-reise-durchs-europa-des-zwanzigsten-jahrhunderts/)
+* [>>Free and open source software gave us no-cost software development<<](https://utcc.utoronto.ca/~cks/space/blog/tech/FOSSGaveUsNoCostDevelopment)
